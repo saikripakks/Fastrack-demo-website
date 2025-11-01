@@ -1,0 +1,33 @@
+body {
+    background-color: black;
+}
+
+h1 {
+    font-size: 70px;
+    text-align: center;
+    color: gray;
+}
+
+img {
+    width: 98%;
+    height: 600px;
+    border: 20px white double;
+    border-radius: 20px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 50px;
+    color: gray;
+}
+.images1{
+ width: 22.5%;
+ height: 300px;
+}
+.image2{
+    width: 31%;
+    height: 300px;
+}
+#i2{
+    height: 400px;
+}
